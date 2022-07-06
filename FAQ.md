@@ -1,6 +1,7 @@
-# Frequently Asked Questions
+This contains Frequently Asked Questions about CPAN Security Advisories
+(CPANSAs).
 
-## How do I report a new security vulnerability?
+# How do I report a new security vulnerability?
 
 [CPAN::Audit](https://metacpan.org/dist/CPAN-Audit) is intended for
 *published* security issues.
@@ -24,7 +25,7 @@ is included with a CPAN module, then you should report it directly to
 the library maintainers (following that library's documented security
 procedures), as well as the CPAN module authors.
 
-## How do I submit a published security vulnerability?
+# How do I submit a published security vulnerability?
 
 Use the New Issue button in the
 [issue tracker](https://github.com/briandfoy/cpan-security-advisory/issues).
@@ -33,7 +34,7 @@ You can also submit a pull request. See the
 [CONTRIBUTING](https://github.com/briandfoy/cpan-security-advisory/blob/master/CONTRIBUTING.md)
 documentation.
 
-## How can I research published security vulnerabilities?
+# How can I research published security vulnerabilities?
 
 The
 [issue tracker](https://github.com/briandfoy/cpan-security-advisory/issues)
@@ -63,3 +64,4 @@ and search for files there, for example,
 ```sh
 git ls-files | grep -F 'zlib.h'
 ```
+`
