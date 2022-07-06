@@ -64,4 +64,3 @@ and search for files there, for example,
 ```sh
 git ls-files | grep -F 'zlib.h'
 ```
-`
