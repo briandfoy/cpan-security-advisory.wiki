@@ -19,14 +19,6 @@ distros/c/cppAdaptive2/src/dlib/external/libpng/png.h
 
 * It uses matio 1.5.0 which has at least one vulnerability, see https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=matio (was #47)
 
-# Dpkg
-
-Was #40.
-
-https://metacpan.org/release/GUILLEM/Dpkg-1.21.9/changes
-
-and also https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=dpkg
-
 # libgit2
 
 I've researched some of the version history for Git-Raw's use of libgit2, see
