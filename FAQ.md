@@ -1,7 +1,16 @@
 This contains Frequently Asked Questions about CPAN Security Advisories
 (CPANSAs).
 
-# How do I report a new security vulnerability?
+# Where does this data come from?
+
+Most of this information comes from the distributions' `Changes`
+files.
+
+Other information, especially for embedded external libraries, comes
+from the [NVD](https://nvd.nist.gov/vuln/search) and
+[CVE](https://cve.mitre.org/cve/search_cve_list.html) databases.
+
+# How do I report a new security issue?
 
 [CPAN::Audit](https://metacpan.org/dist/CPAN-Audit) is intended for
 *published* security issues.
@@ -25,7 +34,7 @@ is included with a CPAN module, then you should report it directly to
 the library maintainers (following that library's documented security
 procedures), as well as the CPAN module authors.
 
-# How do I submit a published security vulnerability?
+# How do I submit a published security issue?
 
 Use the New Issue button in the
 [issue tracker](https://github.com/briandfoy/cpan-security-advisory/issues).
@@ -34,7 +43,10 @@ You can also submit a pull request. See the
 [CONTRIBUTING](https://github.com/briandfoy/cpan-security-advisory/blob/master/CONTRIBUTING.md)
 documentation.
 
-# How can I research published security vulnerabilities?
+Note that you do not need to be one of the distribution's authors to
+submit a new security advisory.
+
+# How can I research published security issues?
 
 The
 [issue tracker](https://github.com/briandfoy/cpan-security-advisory/issues)
@@ -64,3 +76,32 @@ and search for files there, for example,
 ```sh
 git ls-files | grep -F 'zlib.h'
 ```
+
+# How do I report a fixed security issue?
+
+If a newer version of a distribution fixes a reported vulnerability,
+then you can submit an
+[issue](https://github.com/briandfoy/cpan-security-advisory/issues)
+or open a
+[pull request](https://github.com/briandfoy/cpan-security-advisory/pulls).
+
+Note that you do not need to be one of the distribution's authors to
+submit a fix report.
+
+# I don't agree with one of the security advisories for a distribution
+
+Submit an
+[issue](https://github.com/briandfoy/cpan-security-advisory/issues).
+
+If the maintainers of this data agree that the issue is incorrect or
+not applicable, then they will remove it.  Otherwise they may add a
+comment to the issue.
+
+# Can I use a distribution with a security advisory?
+
+We don't block or remove distributions with security advisories, and
+the decision to use any code with a security advisory is up to you.
+
+We recommend that you research the issue to determine whether it
+applies to your use case, or what steps you can take to reduce any
+risks of using that code.
