@@ -1,10 +1,14 @@
+# Included Java .jar and .class files
+
 * [uplug-main](https://metacpan.org/dist/uplug-main) seems to have .jar files included.
 
-* CVEs listed in https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=svn
+# jQuery and related JavaScript are embedded in various Perl modules.
 
-* jQuery and related JavaScript are embedded in various Perl modules.
+# libjpeg
 
-* While researching zlib-related issues #36 I came across a couple of modules with embedded libpng, e.g. Tk (Wast #49)
+# libpng
+
+* While researching zlib-related issues #36 I came across a couple of modules with embedded libpng, e.g. Tk (Was #49)
 
 ```
 $ git ls-files | fgrep '/png.h'
@@ -17,7 +21,9 @@ distros/c/cppAdaptive1/src/dlib/external/libpng/png.h
 distros/c/cppAdaptive2/src/dlib/external/libpng/png.h
 ```
 
-* It uses matio 1.5.0 which has at least one vulnerability, see https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=matio (was #47)
+# matio
+
+PDF-IO-Matlab uses matio 1.5.0 which has at least one vulnerability, see https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=matio (was #47)
 
 # libgit2
 
