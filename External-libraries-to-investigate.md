@@ -1,3 +1,41 @@
+# Included binary libraries
+
+## Wx-PdfDocument
+
+This distribution also includes embedded binaries, see https://metacpan.org/release/MDOOTSON/Wx-PdfDocument-0.21/source/MANIFEST
+```
+mswlibs/builtin/x64/libwxexpat.a
+mswlibs/builtin/x64/libwxjpeg.a
+mswlibs/builtin/x64/libwxpng.a
+mswlibs/builtin/x64/libwxregex.a
+mswlibs/builtin/x64/libwxregexu.a
+mswlibs/builtin/x64/libwxtiff.a
+mswlibs/builtin/x64/libwxzlib.a
+mswlibs/builtin/x64/wxexpat.lib
+mswlibs/builtin/x64/wxjpeg.lib
+mswlibs/builtin/x64/wxpng.lib
+mswlibs/builtin/x64/wxregex.lib
+mswlibs/builtin/x64/wxregexu.lib
+mswlibs/builtin/x64/wxtiff.lib
+mswlibs/builtin/x64/wxzlib.lib
+mswlibs/builtin/x86/libwxexpat.a
+mswlibs/builtin/x86/libwxjpeg.a
+mswlibs/builtin/x86/libwxpng.a
+mswlibs/builtin/x86/libwxregex.a
+mswlibs/builtin/x86/libwxregexu.a
+mswlibs/builtin/x86/libwxtiff.a
+mswlibs/builtin/x86/libwxzlib.a
+mswlibs/builtin/x86/wxexpat.lib
+mswlibs/builtin/x86/wxjpeg.lib
+mswlibs/builtin/x86/wxpng.lib
+mswlibs/builtin/x86/wxregex.lib
+mswlibs/builtin/x86/wxregexu.lib
+mswlibs/builtin/x86/wxtiff.lib
+mswlibs/builtin/x86/wxzlib.lib
+```
+
+See #60.
+
 # Included Java .jar and .class files
 
 * [uplug-main](https://metacpan.org/dist/uplug-main) seems to have .jar files included.
