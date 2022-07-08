@@ -81,3 +81,14 @@ winhtt[ TBD
 I've created a ticket https://github.com/jacquesg/p5-Git-Raw/issues/223
 
 These deps are part of libgit2. I've sent a separate email to that project regarding zlib.
+
+# Cryptography
+
+We should look over Changes and any open issues for cryptography-related modules, including
+modules in the Digest or Crypt namespaces.
+
+Also see
+- File-KeePass
+- File-KDBX
+- Net-SSH-Perl
+- Net-SSLeay
