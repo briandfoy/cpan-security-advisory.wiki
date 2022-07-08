@@ -1,4 +1,6 @@
-# Included binary libraries
+This is a document listing items to research.
+
+# Included external binary libraries
 
 ## Wx-PdfDocument
 
@@ -40,11 +42,16 @@ See #60.
 
 * [uplug-main](https://metacpan.org/dist/uplug-main) seems to have .jar files included.
 
-# jQuery and related JavaScript are embedded in various Perl modules.
+# Included JavaScript
 
-# libjpeg
+There are many modules that include jQuery and other JavaScript
+libraries as part of the distribution.
 
-# libpng
+# Included external libraries
+
+## libjpeg
+
+## libpng
 
 * While researching zlib-related issues #36 I came across a couple of modules with embedded libpng, e.g. Tk (Was #49)
 
@@ -59,11 +66,12 @@ distros/c/cppAdaptive1/src/dlib/external/libpng/png.h
 distros/c/cppAdaptive2/src/dlib/external/libpng/png.h
 ```
 
-# matio
+## matio
 
-PDF-IO-Matlab uses matio 1.5.0 which has at least one vulnerability, see https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=matio (was #47)
+PDF-IO-Matlab uses matio 1.5.0 which has at least one vulnerability,
+see https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=matio (was #47)
 
-# libgit2
+## libgit2
 
 I've researched some of the version history for Git-Raw's use of libgit2, see
 
