@@ -42,6 +42,66 @@ See #60.
 
 * [uplug-main](https://metacpan.org/dist/uplug-main) seems to have .jar files included.
 
+```sh
+git ls-files | grep '.\(jar\|class\)$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq > /tmp/java-distros
+```
+
+The following list of distributions with Java .jar or .class files:
+```
+Acme-CPANModulesBundle-Import-MojoliciousAdvent-2017
+Alien-Ditaa
+Alien-InteractiveBrokers
+Alien-Jerl
+Alien-Saxon
+Alien-SeleniumRC
+Apache2-WebApp-Toolkit
+App-Basis-ConvertText2
+Archive-Extract
+Archive-Probe
+arXiv
+Bio_AssemblyImprovement
+Couchbase
+Couchbase-Client
+DateTime-TimeZone-HPUX
+Date-Tolkien-Shire-Data
+Db-DFC
+DBD-JDBC
+Dist-Zilla-Plugin-Web
+dotReader
+EBook-EPUB-Check
+FreeWRL
+hyperic-sigar
+IBM-LoadLeveler
+Image-WebP
+Inline-Java
+Java
+Java-2Perl6API
+Java-Build
+Java-JVM-Classfile
+Java-SJ
+JDBC
+Jemplate
+jp_beta
+Lingua-StanfordCoreNLP
+Maplat
+Music-NeoRiemannianTonnetz
+Net-RabbitMQ-Java
+NLP-Service
+osgish
+Package-Tent
+PerlPoint-Converters
+TBX-Checker
+Text-ClearSilver
+Text-PDF2XML
+UML-Sequence
+uplug-main
+Wasm-Wasm3
+WWW-HtmlUnit
+XML-Filter-Essex
+XML-Jing
+XML-Schema
+```
+
 # Included JavaScript
 
 There are many modules that include jQuery and other JavaScript
