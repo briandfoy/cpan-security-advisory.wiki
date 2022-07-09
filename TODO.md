@@ -2,6 +2,83 @@ This is a document listing items to research.
 
 # Included external binary libraries
 
+The following distributions have Windows/DOS .dll and .exe files:
+```sh
+git ls-files | grep '.\(dll\|exe\)$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq > /tmp/dll-distros
+``
+
+```
+Acme-MITHALDU-BleedingOpenGL
+Album
+Alien-Base-ModuleBuild
+Alien-BatToExeConverter
+Alien-Build
+Alien-MeCab
+Alien-Win32-LZMA
+Alien-wxWidgets
+Apache2-AutoIndex-XSLT
+App-dumpbin
+App-SweeperBot
+App-whichdll
+CAD-ProEngineer
+Cisco-IPPhone
+Clang-CastXML
+Config-LotusNotes
+Crypt-MatrixSSL
+Data-ParseBinary
+Device-LabJack
+Device-ParallelPort-drv-win32
+Device-Velleman-K8055
+dmake
+eicndhcpd_v111_src
+ExtUtils-Depends
+FFI-CheckLib
+File-Which
+HoneyClient-Agent
+HoneyClient-DB
+HoneyClient-Manager
+HoneyClient-Util
+Image-ExifTool
+lanman
+LEOCHARRE-Dev
+Lingua-EN-SENNA
+Mecom
+Net-FullAuto
+Notes
+OpenGL
+OpenGL-GLUT
+PeopleSoft
+Perl-Dist-Strawberry
+Perl-Dist-WiX
+perl_mlb
+Portable
+Portable-Dist
+Prima-prigraph-win32
+Run-Parts
+SOM
+Sys-GNU-ldconfig
+Tie-LevelDB
+tinyperl
+Win32-API
+Win32-Excel-Refresh
+Win32-Exe
+Win32-FTDI-FTD2XX
+Win32-GUI
+Win32-GUI-Scintilla
+Win32-GuiTest
+Win32-IEAutomation
+Win32-PEFile
+Win32-PerfMon
+Win32-PerlExe-Env
+Win32-Resources
+Win32-ServiceManager
+Win32-SqlServer
+Win32-TSA-Notify
+Win32-Vcpkg
+Win32-Watir
+XS-libdwarf
+```
+
 ## Wx-PdfDocument
 
 This distribution also includes embedded binaries, see https://metacpan.org/release/MDOOTSON/Wx-PdfDocument-0.21/source/MANIFEST
