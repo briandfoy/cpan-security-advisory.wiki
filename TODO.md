@@ -47,7 +47,7 @@ See #60.
 There are many modules that include jQuery and other JavaScript
 libraries as part of the distribution.
 
-The following list if distributions have JavaScript, generated from
+The following list of distributions have JavaScript, generated from
 ```sh
 git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 ```
