@@ -5,7 +5,7 @@ This is a document listing items to research.
 The following distributions have Windows/DOS .dll and .exe files:
 ```sh
 git ls-files | grep '.\(dll\|exe\)$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq > /tmp/dll-distros
-``
+```
 
 ```
 Acme-MITHALDU-BleedingOpenGL
