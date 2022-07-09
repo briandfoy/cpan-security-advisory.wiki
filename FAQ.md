@@ -48,9 +48,12 @@ submit a new security advisory.
 
 # How can I research published security issues?
 
+The [TODO](TODO) list in the Wiki contains a list of distributions
+that need further investigation.
+
 The
 [issue tracker](https://github.com/briandfoy/cpan-security-advisory/issues)
-may list distributions that need further research.
+may also list distributions that need further research.
 
 A distribution's `Changes` file will usually document any security
 fixes.  It may also note any upgrades to included external libraries:
