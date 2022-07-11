@@ -813,6 +813,18 @@ These deps are part of libgit2. I've sent a separate email to that project regar
 
 MarpaX-ELSIF includes pcre2, among other libraries. Do any others?
 
+## libucl
+
+Config-UCL has libuc-0.8.1, but it appears that [libucl](https://github.com/vstakhov/libucl) is updated more recently but the ChangeLog file is not,
+which means that it might be a newer version.  (The `configure.ac` in the git repo calls the version "0.8.2".)
+
+libucl also has some fixed security issues that are not CVEs:
+- https://github.com/ChijinZ/security_advisories/tree/master/libucl-230f197
+- https://github.com/vstakhov/libucl/pull/260
+
+But it does not look like the embedded version of libucl contains the most recent security fix.
+
+
 ## lua
 
 Some modules amay include a version of lua.
