@@ -796,11 +796,10 @@ These deps are part of libgit2. I've sent a separate email to that project regar
 
 ## libpcre and libpcre2
 
-MarpaX-ELSIF includes pcre2, among other libraries. Do any others?
-
-- libgit2 has pcre as an internal dependency
-- Perl6-Pugs
-- re-engine-RE2 may have pcre
+- [x] MarpaX-ELSIF includes pcre2, among other libraries. Do any others?
+- [ ] libgit2 has pcre as an internal dependency
+- [x] Perl6-Pugs
+- [ ] re-engine-RE2 may have pcre
 
 ## libucl
 
