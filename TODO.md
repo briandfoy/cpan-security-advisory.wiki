@@ -770,21 +770,6 @@ Zucchini
 
 ## libjpeg
 
-## libpng
-
-* While researching zlib-related issues #36 I came across a couple of modules with embedded libpng, e.g. Tk (Was #49)
-
-```
-$ git ls-files | fgrep '/png.h'
-distros/A/Alien-FreeImage/src/Source/LibPNG/png.h
-distros/I/Image-PNG-Simple/libpng-1.6.17/png.h
-distros/P/Prima-codecs-win32/lib/Prima/codecs/win32/include/png.h
-distros/P/Prima-codecs-win64/lib/Prima/codecs/win64/include/png.h
-distros/T/Tk/PNG/libpng/png.h
-distros/c/cppAdaptive1/src/dlib/external/libpng/png.h
-distros/c/cppAdaptive2/src/dlib/external/libpng/png.h
-```
-
 ## matio
 
 PDF-IO-Matlab uses matio 1.5.0 which has at least one vulnerability,
