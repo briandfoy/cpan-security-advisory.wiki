@@ -794,9 +794,13 @@ I've created a ticket https://github.com/jacquesg/p5-Git-Raw/issues/223
 
 These deps are part of libgit2. I've sent a separate email to that project regarding zlib.
 
-## libpcre2
+## libpcre and libpcre2
 
 MarpaX-ELSIF includes pcre2, among other libraries. Do any others?
+
+- libgit2 has pcre as an internal dependency
+- Perl6-Pugs
+- re-engine-RE2 may have pcre
 
 ## libucl
 
