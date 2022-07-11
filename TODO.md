@@ -824,6 +824,7 @@ libucl also has some fixed security issues that are not CVEs:
 
 But it does not look like the embedded version of libucl contains the most recent security fix.
 
+I have created a ticket for Config-URL https://rt.cpan.org/Ticket/Display.html?id=143727
 
 ## lua
 
