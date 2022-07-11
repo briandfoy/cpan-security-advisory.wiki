@@ -809,6 +809,18 @@ I've created a ticket https://github.com/jacquesg/p5-Git-Raw/issues/223
 
 These deps are part of libgit2. I've sent a separate email to that project regarding zlib.
 
+## libpcre2
+
+MarpaX-ELSIF includes pcre2, among other libraries. Do any others?
+
+## lua
+
+Some modules amay include a version of lua.
+
+## openssl
+
+Socket-Class includes openssl. Do any others?
+
 # Cryptography
 
 We should look over Changes and any open issues for cryptography-related modules, including
