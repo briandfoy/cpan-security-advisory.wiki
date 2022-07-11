@@ -815,7 +815,7 @@ MarpaX-ELSIF includes pcre2, among other libraries. Do any others?
 
 ## libucl
 
-Config-UCL has libuc-0.8.1, but it appears that [libucl](https://github.com/vstakhov/libucl) is updated more recently but the ChangeLog file is not,
+Config-UCL has libucl-0.8.1, but it appears that [libucl](https://github.com/vstakhov/libucl) is updated more recently but the ChangeLog file is not,
 which means that it might be a newer version.  (The `configure.ac` in the git repo calls the version "0.8.2".)
 
 libucl also has some fixed security issues that are not CVEs:
