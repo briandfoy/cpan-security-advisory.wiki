@@ -732,8 +732,8 @@ git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 -[ ] Web-Library-UnderscoreJS
 -[ ] Web-Scaffold
 -[ ] WebService-Google-Closure
--[ ] WebSocket
--[ ] Wight
+-[x] WebSocket
+-[x] Wight
 -[ ] Wight-Chart
 -[ ] Win32-SqlServer-DTS
 -[ ] WWW-Crawler-Mojo
@@ -752,11 +752,11 @@ git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 -[ ] XTaTIK
 -[ ] XUL-App
 -[ ] XUL-Node
--[ ] Yancy
--[ ] YATT-Lite
+-[x] Yancy
+-[x] YATT-Lite
 -[x] Yeb
 -[x] Yeb-Plugin-Xslate
--[ ] Yote-Server
+-[x] Yote-Server
 -[x] Yukki
 -[x] Zabbix-Reporter
 -[x] Zonemaster-GUI
