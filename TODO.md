@@ -757,8 +757,8 @@ git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 -[ ] Yeb
 -[ ] Yeb-Plugin-Xslate
 -[ ] Yote-Server
--[ ] Yukki
--[ ] Zabbix-Reporter
+-[x] Yukki
+-[x] Zabbix-Reporter
 -[x] Zonemaster-GUI
 -[x] Zucchini
 
