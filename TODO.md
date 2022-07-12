@@ -759,7 +759,7 @@ git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 -[ ] Yote-Server
 -[ ] Yukki
 -[ ] Zabbix-Reporter
--[ ] Zonemaster-GUI
+-[x] Zonemaster-GUI
 -[x] Zucchini
 
 # Included external libraries
