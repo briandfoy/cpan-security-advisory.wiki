@@ -715,9 +715,9 @@ git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 -[ ] Ukigumo-Server
 -[ ] UR
 -[ ] v6
--[ ] Valence
--[ ] Vote
--[ ] W3C-LinkChecker
+-[x] Valence
+-[x] Vote
+-[x] W3C-LinkChecker
 -[ ] Wasm-Wasm3
 -[ ] Wcpancover
 -[ ] Web-AssetLib
@@ -734,22 +734,22 @@ git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 -[ ] WebService-Google-Closure
 -[x] WebSocket
 -[x] Wight
--[ ] Wight-Chart
--[ ] Win32-SqlServer-DTS
--[ ] WWW-Crawler-Mojo
--[ ] WWW-IRail-API
+-[x] Wight-Chart
+-[x] Win32-SqlServer-DTS
+-[x] WWW-Crawler-Mojo
+-[x] WWW-IRail-API
 -[ ] WWW-Mechanize-PhantomJS
--[ ] WWW-ORCID
+-[x] WWW-ORCID
 -[ ] WWW-REST-Apid
 -[ ] WWW-Selenium-Utils
--[ ] WWW-UsePerl-Server
--[ ] WWW-Wikipedia-TemplateFiller
--[ ] WWW-WTF
+-[x] WWW-UsePerl-Server
+-[x] WWW-Wikipedia-TemplateFiller
+-[x] WWW-WTF
 -[ ] X10-Home
 -[ ] XAS-Service
 -[ ] Xmldoom
 -[ ] XS-libuv
--[ ] XTaTIK
+-[x] XTaTIK
 -[ ] XUL-App
 -[ ] XUL-Node
 -[x] Yancy
