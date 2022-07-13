@@ -674,7 +674,7 @@ git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 -[ ] Silki
 -[ ] Slovo
 -[ ] Smolder
--[ ] SockJS
+-[x] SockJS
 -[ ] Solstice
 -[ ] Squatting
 -[ ] SReview
@@ -700,10 +700,10 @@ git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 -[ ] Test-Mocha-PhantomJS
 -[ ] Test-WWW-Jasmine
 -[ ] Text-Md2Inao
--[ ] Text-PO
+-[x] Text-PO
 -[ ] Text-SmartLinks
 -[ ] Text-Table-HTML-DataTables
--[ ] Tinker
+-[x] Tinker
 -[ ] Tree-PseudoIncLib
 -[ ] Treex-View
 -[ ] TT2-Play-Area
@@ -711,10 +711,10 @@ git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 -[ ] Twiggy
 -[ ] UAV-Pilot
 -[ ] UAV-Pilot-ARDrone
--[ ] Ukigumo-Agent
+-[x] Ukigumo-Agent
 -[x] Ukigumo-Server
 -[x] UR
--[ ] v6
+-[x] v6
 -[x] Valence
 -[x] Vote
 -[x] W3C-LinkChecker
