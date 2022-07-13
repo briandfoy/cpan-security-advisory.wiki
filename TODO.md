@@ -712,7 +712,7 @@ git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 -[ ] UAV-Pilot
 -[ ] UAV-Pilot-ARDrone
 -[ ] Ukigumo-Agent
--[ ] Ukigumo-Server
+-[x] Ukigumo-Server
 -[x] UR
 -[ ] v6
 -[x] Valence
