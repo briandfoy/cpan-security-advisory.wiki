@@ -669,16 +669,16 @@ git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 -[ ] Scripting
 -[ ] SeeAlso-Server
 -[ ] Serengeti
--[ ] Serge
+-[x] Serge
 -[ ] Sidef
--[ ] Silki
+-[x] Silki
 -[ ] Slovo
--[ ] Smolder
+-[x] Smolder
 -[x] SockJS
 -[ ] Solstice
--[ ] Squatting
+-[x] Squatting
 -[ ] SReview
--[ ] Stardust
+-[x] Stardust
 -[ ] Strehler
 -[ ] Strehler-RSS
 -[ ] String-Comments-Extract
