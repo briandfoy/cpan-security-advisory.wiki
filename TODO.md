@@ -581,14 +581,14 @@ git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 -[ ] Pcore-Chrome
 -[ ] PDF-Reuse-Tutorial
 -[ ] perfSONAR\_PS-Services-PingER
--[ ] Perl6-Pugs
+-[x] Perl6-Pugs
 -[ ] Perlbal-Plugin-Expires
 -[ ] perlbench
 -[ ] PerlBench
 -[ ] Perldoc-Server
 -[ ] PerlMonksFlairApp
 -[ ] Photography-Website
--[ ] Plack
+-[x] Plack
 -[ ] Plack-App-MCCS
 -[ ] Plack-App-Proxy-Selective
 -[ ] Plack-App-SeeAlso
@@ -666,11 +666,11 @@ git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 -[ ] RTx-Foundry
 -[ ] RTx-MD5Auth
 -[ ] RTx-Timeline
--[ ] Scripting
+-[x] Scripting
 -[ ] SeeAlso-Server
--[ ] Serengeti
+-[x] Serengeti
 -[x] Serge
--[ ] Sidef
+-[x] Sidef
 -[x] Silki
 -[ ] Slovo
 -[x] Smolder
