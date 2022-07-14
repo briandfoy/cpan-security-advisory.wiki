@@ -574,18 +574,18 @@ git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 -[ ] OpenGuides
 -[ ] OpenThought
 -[ ] OpusVL-AppKit
--[ ] Padre
--[ ] Padre-Plugin-Plack
+-[x] Padre
+-[x] Padre-Plugin-Plack
 -[ ] Parley
--[ ] Pcore
--[ ] Pcore-Chrome
+-[x] Pcore
+-[x] Pcore-Chrome
 -[ ] PDF-Reuse-Tutorial
 -[ ] perfSONAR\_PS-Services-PingER
 -[x] Perl6-Pugs
 -[ ] Perlbal-Plugin-Expires
--[ ] perlbench
--[ ] PerlBench
--[ ] Perldoc-Server
+-[x] perlbench
+-[x] PerlBench
+-[x] Perldoc-Server
 -[ ] PerlMonksFlairApp
 -[ ] Photography-Website
 -[x] Plack
