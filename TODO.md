@@ -456,7 +456,7 @@ git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 -[ ] Jifty-Plugin-WyzzEditor
 -[ ] JQuery
 -[ ] jQuery-DataTables
--[ ] JS
+-[x] JS
 -[ ] JSAN-Librarian
 -[ ] JSAN-Parse-FileDeps
 -[ ] js-app
@@ -470,14 +470,14 @@ git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 -[ ] JSON-SchemaValidator
 -[ ] JSON-TinyValidatorV4
 -[ ] JSORB
--[ ] JSPL
+-[x] JSPL
 -[ ] JS-SourceMap
 -[ ] JSTAPd
 -[ ] JS-Test-Base
 -[ ] JS-Test-Simple
 -[ ] junoscript-perl
 -[ ] KiokuDB-Navigator
--[ ] Kossy
+-[x] Kossy
 -[ ] Labyrinth-Demo
 -[ ] Labyrinth-Plugin-Album
 -[ ] Labyrinth-Plugin-Articles-Diary
@@ -563,16 +563,16 @@ git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 -[ ] Nephia-Plugin-ResponseHandler
 -[ ] Nephia-Plugin-SocketIO
 -[ ] Nephia-Setup-Plugin-Assets-JQuery
--[ ] Nes
+-[x] Nes
 -[ ] Net-FullAuto
 -[x] Net-Google-Code
 -[x] Net-Statsd-Server
 -[x] Net-Whois-Raw
--[ ] Nginx-Redis
+-[x] Nginx-Redis
 -[ ] OAuthomatic
 -[ ] OCBNET-WebSprite
--[ ] OpenGuides
--[ ] OpenThought
+-[x] OpenGuides
+-[x] OpenThought
 -[ ] OpusVL-AppKit
 -[x] Padre
 -[x] Padre-Plugin-Plack
