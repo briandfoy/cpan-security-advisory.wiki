@@ -555,19 +555,19 @@ git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 -[ ] MojoX-ValidateHeadLinks
 -[ ] Monitoring-Reporter
 -[ ] Monitoring-Spooler
--[ ] MooseX-amine
+-[x] MooseX-amine
 -[ ] Mozilla-Persona
 -[ ] Muldis-D-Manual
--[ ] MVC-Neaf
--[ ] MySQL-Admin
+-[x] MVC-Neaf
+-[x] MySQL-Admin
 -[ ] Nephia-Plugin-ResponseHandler
 -[ ] Nephia-Plugin-SocketIO
 -[ ] Nephia-Setup-Plugin-Assets-JQuery
 -[ ] Nes
 -[ ] Net-FullAuto
--[ ] Net-Google-Code
--[ ] Net-Statsd-Server
--[ ] Net-Whois-Raw
+-[x] Net-Google-Code
+-[x] Net-Statsd-Server
+-[x] Net-Whois-Raw
 -[ ] Nginx-Redis
 -[ ] OAuthomatic
 -[ ] OCBNET-WebSprite
