@@ -188,8 +188,8 @@ The following list of distributions have JavaScript, generated from
 ```sh
 git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 ```
--[ ] ack
--[ ] Ado
+- [ ] ack
+- [ ] Ado
 -[ ] Algorithm-CouponCode
 -[ ] Alice
 -[ ] Alien-CodePress
