@@ -764,6 +764,10 @@ git ls-files | grep '.js$' | sed 's|distros/./\([^/]\+\)/.\+|\1|' | sort | uniq
 
 # Included external libraries
 
+## picohttpparser
+
+Investigate HTTP::Parser::XS and Gazelle using picohttpparser #95
+
 ## libjpeg
 
 ## matio
